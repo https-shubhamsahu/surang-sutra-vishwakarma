@@ -17,3 +17,8 @@ SURANG is a collision-tolerant scout. An X-quad sits inside a single-axis rotati
 | `electronics/` | KiCad 10 schematics (SUTRA puck PCB, SURANG avionics interconnect), ERC reports, pin map, power budget, BOM |
 
 AI tools assisted with the CAD scripting, the analysis code and the renders; visuals made that way are labelled "AI Generated" in our Stage 2 deck. The design decisions, review and fabrication are the team's.
+
+## Licence
+
+- Code and firmware: Apache-2.0, see `LICENSE`.
+- Hardware design files (the CAD model and exports in `cad/`, the KiCad project in `electronics/kicad/`): CERN-OHL-P-2.0, see `LICENSE-HARDWARE`.
