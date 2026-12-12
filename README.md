@@ -15,6 +15,7 @@ SURANG is a collision-tolerant scout. An X-quad sits inside a single-axis rotati
 | `renders/` | Assembly, exploded and section renders |
 | `fea/` | Cage space-frame FEA, arm and axle checks, convergence study, flight-budget calculations (Python) |
 | `electronics/` | KiCad 10 schematics (SUTRA puck PCB, SURANG avionics interconnect), ERC reports, pin map, power budget, BOM |
+| `firmware/` | ESP-NOW relay firmware (one Arduino sketch, scout, base and relay roles). All 3 roles compile; not flashed yet |
 
 AI tools assisted with the CAD scripting, the analysis code and the renders; visuals made that way are labelled "AI Generated" in our Stage 2 deck. The design decisions, review and fabrication are the team's.
 
